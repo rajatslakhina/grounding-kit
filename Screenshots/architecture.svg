@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="1000" height="580" rx="10" fill="#0d1117"/>
+  <text x="30" y="40" font-size="19" font-weight="700" fill="#e6edf3">GroundingKit</text>
+  <text x="30" y="62" font-size="12.5" fill="#8b949e">An answer is a claim about the sources &#8212; check it one claim at a time, and say which source proves which sentence.</text>
+
+  <rect x="30" y="86" width="210" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="45" y="110" font-size="13" font-weight="600" fill="#e6edf3">answer</text>
+  <text x="45" y="130" font-size="11.5" fill="#8b949e">the model&#8217;s text, with</text>
+  <text x="45" y="147" font-size="11.5" fill="#8b949e">[doc-1] citation markers</text>
+
+  <rect x="30" y="176" width="210" height="74" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="45" y="200" font-size="13" font-weight="600" fill="#e6edf3">EvidenceSet</text>
+  <text x="45" y="220" font-size="11.5" fill="#8b949e">the passages actually put</text>
+  <text x="45" y="237" font-size="11.5" fill="#8b949e">in front of it &#8212; never empty</text>
+
+  <path d="M240 123 H288" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M240 213 H288 V150" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+
+  <rect x="290" y="86" width="196" height="74" rx="8" fill="#161b22" stroke="#1f6feb"/>
+  <text x="305" y="110" font-size="13" font-weight="600" fill="#58a6ff">ClaimSegmenting</text>
+  <text x="305" y="130" font-size="11.5" fill="#8b949e">one claim per sentence;</text>
+  <text x="305" y="147" font-size="11.5" fill="#8b949e">markers pulled out of the text</text>
+
+  <rect x="290" y="176" width="196" height="74" rx="8" fill="#161b22" stroke="#1f6feb"/>
+  <text x="305" y="200" font-size="13" font-weight="600" fill="#58a6ff">ClaimSupportScoring</text>
+  <text x="305" y="220" font-size="11.5" fill="#8b949e">recall of the claim over the</text>
+  <text x="305" y="237" font-size="11.5" fill="#8b949e">best passage + any conflict</text>
+
+  <text x="290" y="272" font-size="11" fill="#6e7681">both are seams &#8212; swap either without touching the gate</text>
+
+  <path d="M486 123 H534 V186" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M486 213 H534" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+
+  <rect x="536" y="86" width="434" height="200" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="552" y="110" font-size="13" font-weight="600" fill="#e6edf3">GroundingVerifier &#8212; actor</text>
+
+  <text x="552" y="136" font-size="11.5" fill="#8b949e">grounding &#8212; against every source</text>
+  <rect x="552" y="145" width="122" height="24" rx="5" fill="#12261a" stroke="#2ea043"/>
+  <text x="562" y="161" font-size="11" fill="#7ee787">supported</text>
+  <rect x="682" y="145" width="140" height="24" rx="5" fill="#1c2128" stroke="#484f58"/>
+  <text x="692" y="161" font-size="11" fill="#c9d1d9">partiallySupported</text>
+  <rect x="830" y="145" width="124" height="24" rx="5" fill="#1c2128" stroke="#484f58"/>
+  <text x="840" y="161" font-size="11" fill="#c9d1d9">notEvaluable</text>
+  <rect x="552" y="175" width="122" height="24" rx="5" fill="#2d1214" stroke="#f85149"/>
+  <text x="562" y="191" font-size="11" fill="#ff7b72">unsupported</text>
+  <rect x="682" y="175" width="140" height="24" rx="5" fill="#2d1214" stroke="#f85149"/>
+  <text x="692" y="191" font-size="11" fill="#ff7b72">contradicted</text>
+  <text x="830" y="191" font-size="10.5" fill="#6e7681">silence vs. denial</text>
+
+  <text x="552" y="224" font-size="11.5" fill="#8b949e">attribution &#8212; against the sources this claim cited</text>
+  <rect x="552" y="233" width="128" height="24" rx="5" fill="#2d1214" stroke="#f85149"/>
+  <text x="562" y="249" font-size="11" fill="#ff7b72">unknownSource</text>
+  <rect x="688" y="233" width="180" height="24" rx="5" fill="#2d1214" stroke="#f85149"/>
+  <text x="698" y="249" font-size="11" fill="#ff7b72">citationDoesNotSupport</text>
+  <rect x="876" y="233" width="78" height="24" rx="5" fill="#2d1214" stroke="#f85149"/>
+  <text x="886" y="249" font-size="11" fill="#ff7b72">missing</text>
+
+  <text x="552" y="274" font-size="10.5" fill="#6e7681">a claim can be grounded and still mis-cited &#8212; that is a different repair</text>
+
+  <path d="M753 286 V318" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+
+  <rect x="536" y="320" width="434" height="96" rx="8" fill="#161b22" stroke="#1f6feb"/>
+  <text x="552" y="344" font-size="13" font-weight="600" fill="#58a6ff">GroundingPolicy</text>
+  <text x="552" y="364" font-size="11.5" fill="#8b949e">thresholds &#183; citations required &#183; unsupported budget &#183; disposition</text>
+  <rect x="552" y="376" width="118" height="26" rx="5" fill="#1c2128" stroke="#484f58"/>
+  <text x="562" y="393" font-size="11" fill="#c9d1d9">refuse</text>
+  <rect x="682" y="376" width="118" height="26" rx="5" fill="#1c2128" stroke="#484f58"/>
+  <text x="692" y="393" font-size="11" fill="#c9d1d9">strip</text>
+  <rect x="812" y="376" width="142" height="26" rx="5" fill="#1c2128" stroke="#484f58"/>
+  <text x="822" y="393" font-size="11" fill="#c9d1d9">annotate</text>
+
+  <path d="M753 416 V448" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+
+  <rect x="536" y="450" width="434" height="96" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="552" y="474" font-size="13" font-weight="600" fill="#e6edf3">GroundingReport</text>
+  <text x="552" y="494" font-size="11.5" fill="#8b949e">a verdict per claim, each with the span that proves it</text>
+  <text x="552" y="513" font-size="11.5" fill="#8b949e">violations that name their claim &#183; used and unused sources</text>
+  <text x="552" y="532" font-size="11.5" fill="#8b949e">decision: accepted / revised / annotated / refused</text>
+
+  <rect x="30" y="320" width="456" height="226" rx="8" fill="#0f1319" stroke="#30363d"/>
+  <text x="46" y="344" font-size="12.5" font-weight="600" fill="#e6edf3">What it refuses to do</text>
+  <text x="46" y="370" font-size="11.5" fill="#8b949e">&#183; call a claim supported without a quotable span</text>
+  <text x="46" y="392" font-size="11.5" fill="#8b949e">&#183; score an answer against an empty evidence set</text>
+  <text x="46" y="414" font-size="11.5" fill="#8b949e">&#183; report silence and denial as the same failure</text>
+  <text x="46" y="436" font-size="11.5" fill="#8b949e">&#183; treat a sentence that asserts nothing as a hallucination</text>
+  <text x="46" y="458" font-size="11.5" fill="#8b949e">&#183; return an empty answer as a successful revision</text>
+  <text x="46" y="480" font-size="11.5" fill="#8b949e">&#183; read a clock &#8212; time is a caller-supplied Int tick</text>
+  <text x="46" y="514" font-size="11" fill="#6e7681">Swift 6 &#183; actor-isolated &#183; zero dependencies &#183; deterministic, offline</text>
+  <text x="46" y="533" font-size="11" fill="#6e7681">54 tests &#183; 100.00% coverage &#183; swiftlint --strict clean</text>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#484f58"/>
+    </marker>
+  </defs>
+</svg>
